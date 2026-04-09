@@ -1,0 +1,7 @@
+FROM apache/airflow:2.8.0
+
+USER airflow
+
+RUN pip install --no-cache-dir requests \
+    && pip install --no-cache-dir hdfs==2.7.0 \
+    && pip install --no-cache-dir apache-airflow-providers-apache-hdfs --no-deps
